@@ -9,4 +9,6 @@ This is a new landing page for my tests using **MARKDOWN** and other _cool_ form
 
 *  list of items to do
 *  another to the list
+*  i think it's worth adding a few features to this Page
 
+Lets see whether I can now **PULL** this page back to the original GitHub.com repository
