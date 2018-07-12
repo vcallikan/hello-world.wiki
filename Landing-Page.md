@@ -12,3 +12,8 @@ This is a new landing page for my tests using **MARKDOWN** and other _cool_ form
 *  i think it's worth adding a few features to this Page
 
 Lets see whether I can now **PULL** this page back to the original GitHub.com repository
+
+That worked **fine!**
+
+Now let's try adding some images and see what the outcome is and then pull the changes on the GitHub Desktop client
+
