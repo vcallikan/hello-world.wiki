@@ -1,0 +1,12 @@
+# Landing Page
+
+This is a new landing page for my tests using **MARKDOWN** and other _cool_ formatting tips that I have learnt while using this wiki.
+
+
+***
+
+> we want to ensure that we are able to find things we need in this wiki
+
+*  list of items to do
+*  another to the list
+
