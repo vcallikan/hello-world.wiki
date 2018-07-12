@@ -15,7 +15,7 @@ Lets see whether I can now **PULL** this page back to the original GitHub.com re
 
 That worked **fine!**
 
-(/Users/vish/Documents/GitHub/hello-world.wiki/hello-world.wiki/UNADJUSTEDNONRAW_thumb_3c69.jpg)
+![](hello-world.wiki/hello-world.wiki/UNADJUSTEDNONRAW_thumb_3c69.jpg)
 
 Now let's try adding some images and see what the outcome is and then pull the changes on the GitHub Desktop client
 
